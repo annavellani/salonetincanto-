@@ -1,0 +1,11 @@
+:root {
+  --white: #ffffff;
+  --ink: #000000;
+  --pink: #ff9fe5;
+  --pink-pale: #ffd4d1;
+  --yellow: #fcf5a7;
+  --placeholder: #f6f3ef;
+  --muted: #625d5a;
+  --font-heading: "Josefin Sans", "Hubot Sans", sans-serif;
+  --font-body: "Hubot Sans", "Arial", sans-serif;
+}
